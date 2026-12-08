@@ -422,7 +422,7 @@ footer {
 }
 .derechos p {
     font-size: 0.6rem;
-    line-height: 1.2rem;
+    line-height: 0.8rem;
 }
 .derechos p span {
     color: var(--themeColor);
